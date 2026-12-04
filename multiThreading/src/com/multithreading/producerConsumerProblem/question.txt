@@ -1,0 +1,14 @@
+Question: (IMPLEMENT PRODUCER AND CONSUMER PROBLEM)
+-----------------------------------------------------------
+
+Two threads:
+1. Producer Thread
+2. Consumer Thread
+
+	share a common and fixed-size buffer as a queue.
+	The producer's job is to generate data and put it into the buffer, 
+	while the consumer's job is to consume the data from the buffer.
+
+The problem is to make sure that-
+- The producer won't produce data if the buffer is full and
+- The consumer won't consume data if the buffer is empty.
