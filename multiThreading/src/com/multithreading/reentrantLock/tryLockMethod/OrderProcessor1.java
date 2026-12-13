@@ -8,7 +8,7 @@
  * the lock again.
  */
 
-package com.reentrantLock.tryLockMethod;
+package com.multithreading.reentrantLock.tryLockMethod;
 
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;

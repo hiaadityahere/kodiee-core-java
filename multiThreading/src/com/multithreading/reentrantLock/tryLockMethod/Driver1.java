@@ -1,4 +1,4 @@
-package com.reentrantLock.tryLockMethod;
+package com.multithreading.reentrantLock.tryLockMethod;
 
 public class Driver1 {
 
