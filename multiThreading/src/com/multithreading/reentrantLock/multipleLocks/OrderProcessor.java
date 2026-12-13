@@ -1,6 +1,5 @@
-package com.reentrantLock.multipleLocks;
+package com.multithreading.reentrantLock.multipleLocks;
 
-import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 
 public class OrderProcessor {

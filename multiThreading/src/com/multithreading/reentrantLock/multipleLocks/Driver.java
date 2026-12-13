@@ -1,4 +1,4 @@
-package com.reentrantLock.multipleLocks;
+package com.multithreading.reentrantLock.multipleLocks;
 
 public class Driver {
 
