@@ -1,4 +1,4 @@
-package com.reentrantLock;
+package com.multithreading.reentrantLock.introduction;
 
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
