@@ -27,6 +27,14 @@ public class Employee implements Cloneable {
 		this.address = address;
 	}
 
+	/**
+	 * The process of creating a copy of an existing object with 
+	 * the same state in a new memory location, 
+	 * where primitives variables are copied independently and 
+	 * reference variables point to newly created copies of the 
+	 * original referenced objects, is called Deep Cloning.
+	 */
+	
 	@Override
 	public Employee clone() throws CloneNotSupportedException {
 		
