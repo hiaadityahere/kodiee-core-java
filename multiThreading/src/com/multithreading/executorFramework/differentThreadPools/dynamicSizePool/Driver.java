@@ -8,11 +8,11 @@ public class Driver {
 	public static void main(String[] args) {
 
 		// executor framework
-		// dynamic sized pool : one task for every thread
+		// dynamic sized pool : it reuses the idle thread
 		ExecutorService executor = Executors.newCachedThreadPool();
 
-		// number of tasks = 5
-		for (int i = 1; i <= 5; i++) {
+		// number of tasks = ten-lakhs
+		for (int i = 1; i <= 1000000; i++) {
 			int taskId = i;
 
 			executor.submit(() -> {
