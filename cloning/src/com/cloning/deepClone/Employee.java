@@ -30,7 +30,7 @@ public class Employee implements Cloneable {
 	/**
 	 * The process of creating a copy of an existing object with 
 	 * the same state in a new memory location, 
-	 * where primitives variables are copied independently and 
+	 * where primitive variables are copied independently and 
 	 * reference variables point to newly created copies of the 
 	 * original referenced objects, is called Deep Cloning.
 	 */
